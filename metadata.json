@@ -1,0 +1,6 @@
+{
+  "name": "LearnMomentum",
+  "description": "Website pembelajaran interaktif adaptif fisika Momentum dan Impuls dengan penilaian esai AI, simulasi PhET, kelas diskusi, Zoom meeting, dan dasbor siswa serta dosen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
